@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>EMBOD·INDEX · 具身智能公司图谱</title>
-<meta name="description" content="12 家具身智能公司、31 款产品的可溯源研究图谱：千寻智能、星动纪元、蚂蚁灵波、银河通用、优必选、宇树、智元、星海图、维他动力、百度、高德、破壳。产品/技术架构/硬件构成/场景客户/路线分歧五维对比，每条动态附来源与可信度标注，口径冲突并存展示，每周更新。">
+<title>机器人行业图谱</title>
+<meta name="description" content="18 家具身智能公司、40 款产品的可溯源研究图谱：优必选、宇树、智元、银河通用、星动纪元、星海图、千寻智能、维他动力、蚂蚁灵波、破壳、高德，及特斯拉、Figure、波士顿动力、Agility、1X、Apptronik、OpenAI 等海外头部。产品/技术架构/硬件构成/场景客户/路线分歧五维对比，每条动态附来源与可信度标注，口径冲突并存展示，每周更新。">
 <meta name="author" content="Jmm">
-<link rel="canonical" href="https://jmm-robot-map.netlify.app/">
+<link rel="canonical" href="https://jingmeiyang-sys.github.io/jmm-robot-map/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="EMBOD·INDEX">
-<meta property="og:title" content="EMBOD·INDEX · 具身智能公司图谱">
-<meta property="og:description" content="12 家公司 · 31 款产品的可溯源研究图谱：多源交叉核验、可信度三级标注、口径冲突并存不选边，每周更新。">
-<meta property="og:url" content="https://jmm-robot-map.netlify.app/">
-<meta property="og:image" content="https://jmm-robot-map.netlify.app/assets/brand.png">
+<meta property="og:site_name" content="机器人行业图谱">
+<meta property="og:title" content="机器人行业图谱">
+<meta property="og:description" content="18 家具身智能公司 · 40 款产品的可溯源研究图谱：多源交叉核验、可信度三级标注、口径冲突并存不选边，每周更新。">
+<meta property="og:url" content="https://jingmeiyang-sys.github.io/jmm-robot-map/">
+<meta property="og:image" content="https://jingmeiyang-sys.github.io/jmm-robot-map/assets/brand.png">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "EMBOD·INDEX 具身智能公司图谱", "description": "18 家具身智能公司、40 款产品、247 条带来源与可信度标注的动态；多源交叉核验，口径冲突并存展示，每周更新。", "url": "https://jmm-robot-map.netlify.app/", "inLanguage": "zh-CN", "creator": {"@type": "Person", "name": "Jmm"}, "dateModified": "2026-12-20", "license": "https://jmm-robot-map.netlify.app/", "keywords": ["具身智能", "人形机器人", "机器狗", "行业研究", "可溯源数据"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "机器人行业图谱", "description": "18 家具身智能公司、40 款产品、254 条带来源与可信度标注的动态；多源交叉核验，口径冲突并存展示，每周更新。", "url": "https://jingmeiyang-sys.github.io/jmm-robot-map/", "inLanguage": "zh-CN", "creator": {"@type": "Person", "name": "Jmm"}, "dateModified": "2026-12-20", "license": "https://jingmeiyang-sys.github.io/jmm-robot-map/", "keywords": ["具身智能", "人形机器人", "机器狗", "行业研究", "可溯源数据"]}</script>
 <style>
 :root{
   --bg:#f6f7f9; --paper:#fff; --ink:#1b2128; --ink-dim:#5a646e; --ink-faint:#8a939c;
@@ -185,10 +185,18 @@ main{padding:22px 0 80px}
 .p-card .desc{font-size:12.8px;color:var(--ink-dim);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .p-card .spec{font-size:12.3px;color:var(--ink-faint);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:6px;border-top:1px dashed var(--line);padding-top:6px}
 .p-empty{font-size:12.5px;color:var(--ink-faint);font-style:italic}
+/* 产品矩阵 · 公司分组框 */
+.co-group{margin-bottom:18px;background:color-mix(in srgb,var(--co) 3%,var(--paper));border:1px solid color-mix(in srgb,var(--co) 26%,var(--line));border-left:4px solid var(--co);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.cg-head{display:flex;align-items:center;gap:9px;margin:0 0 12px;flex-wrap:wrap}
+.cg-head i{width:11px;height:11px;border-radius:50%;background:var(--co);flex:none}
+.cg-head b{font-size:16px;color:var(--ink)}
+.cg-head .en{font-size:12px;color:var(--ink-faint)}
+.cg-head .cg-n{margin-left:auto;font-size:12px;color:var(--ink-faint)}
+@media(max-width:760px){.co-group{padding:12px}.co-group .g3{grid-template-columns:1fr}}
 
 /* ---------- 技术架构 ---------- */
-.co-sec{margin-bottom:26px}
-.co-sec h3{display:flex;align-items:center;gap:9px;font-size:17px;margin:0 0 4px}
+.co-sec{margin-bottom:22px;background:color-mix(in srgb,var(--co) 3%,var(--paper));border:1px solid color-mix(in srgb,var(--co) 26%,var(--line));border-left:4px solid var(--co);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.co-sec h3{display:flex;align-items:center;gap:9px;font-size:17px;margin:0 0 12px}
 .co-sec h3 i{width:11px;height:11px;border-radius:50%;background:var(--co)}
 .co-sec .sub{font-size:12.5px;color:var(--ink-faint);margin:0 0 14px}
 .pipe{display:flex;align-items:stretch;gap:0;margin-bottom:14px;overflow-x:auto;padding-bottom:4px}
@@ -216,6 +224,14 @@ table.mx td.fixl small{display:block;font-weight:400;color:var(--ink-faint)}
 table.mx td .cl{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:190px;color:var(--ink-dim)}
 table.mx td.none{color:var(--none);text-align:center}
 table.mx tr:hover td{background:color-mix(in srgb,var(--chip) 55%,transparent)}
+/* 硬件矩阵 · 公司组头行 */
+table.mx tr.mx-co td{background:color-mix(in srgb,var(--co) 8%,var(--paper));border-top:2px solid color-mix(in srgb,var(--co) 45%,var(--line));border-bottom:1px solid var(--line);padding:9px 10px}
+table.mx tr.mx-co:hover td{background:color-mix(in srgb,var(--co) 8%,var(--paper))}
+table.mx tr.mx-co td.fixl{white-space:nowrap;font-weight:400}
+table.mx tr.mx-co td i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--co);margin-right:8px}
+table.mx tr.mx-co td b{font-size:13.5px;color:var(--ink)}
+table.mx tr.mx-co td .en{font-size:12px;color:var(--ink-faint);margin-left:8px}
+table.mx tr.mx-co td em{font-style:normal;font-size:12px;color:var(--ink-faint);margin-left:10px}
 .legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:var(--ink-faint)}
 .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 
@@ -327,14 +343,12 @@ table.rd .cum{font-size:12px;color:var(--ink-faint);margin-top:5px}
 .pos-chip{position:absolute;top:26px;width:var(--track-chip);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;background:none;border:0;padding:0;z-index:2}
 .pos-chip b{font-size:11.5px;background:var(--co);color:#fff;border-radius:99px;padding:3px 9px;white-space:nowrap;box-shadow:var(--shadow)}
 .pos-chip span{font-size:10.5px;color:var(--ink-faint);text-align:center;line-height:1.35;overflow-wrap:anywhere}
-.pos-chip:hover b,.pos-chip.hot b{outline:2px solid color-mix(in srgb,var(--co) 40%,transparent)}
-.pos-chip.hot span{color:var(--ink)}
+.pos-chip:hover b{outline:2px solid color-mix(in srgb,var(--co) 40%,transparent)}
 .axis .quotes{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
 .axis .quotes p{margin:0 0 7px;font-size:12.6px;color:var(--ink-dim);line-height:1.7}
 .axis .quotes p:last-child{margin-bottom:0}
 .axis .quotes b{color:var(--ink)}
 .axis .quotes .miss{color:var(--ink-faint);font-style:italic}
-.axis .quotes p.hot{background:var(--chip);border-radius:8px;padding:5px 9px}
 @media(max-width:680px){.axis{--track-inset:46px;--track-chip:80px;--row-step:44px}}
 
 /* ---------- 弹窗 ---------- */
@@ -357,6 +371,17 @@ table.rd .cum{font-size:12px;color:var(--ink-faint);margin-top:5px}
 .mfield .v{font-size:13.2px;color:var(--ink);line-height:1.7;white-space:pre-wrap}
 .mfield .v.empty{color:var(--none);font-style:italic;font-size:12.5px}
 .m-co-bar{height:5px;background:var(--co);margin:-18px -18px 14px}
+/* 分歧依据：锚定胶囊旁的悬浮卡（悬停预览 / 点击常驻），无遮罩不挡页面 */
+#axisModalLayer{display:block;padding:0;pointer-events:none}
+#axisModalLayer[hidden]{display:none}
+#axisModalLayer .modal{position:absolute;pointer-events:auto;width:min(420px,calc(100vw - 24px));max-height:min(62vh,540px);margin:0;box-shadow:0 14px 44px rgba(8,12,16,.24)}
+#axisModalLayer.pinned .modal{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 18px 56px rgba(8,12,16,.3)}
+#axisModalLayer .modal header{padding:12px 14px}
+#axisModalLayer .modal header .t b{font-size:16px}
+#axisModalLayer .modal header .btns button{width:28px;height:28px;font-size:14px}
+#axisModalLayer .body{display:block;padding:14px 16px}
+#axisModalLayer .m-co-bar{margin:-14px -16px 12px}
+#axisModalLayer .msec{margin-bottom:6px}
 @media(max-width:640px){.modal{width:100%}}
 
 /* ---------- 情报库 ---------- */
@@ -427,7 +452,7 @@ table.rd .cum{font-size:12px;color:var(--ink-faint);margin-top:5px}
   <div class="wrap">
     <a class="brand" href="#overview">
       <span class="brand-mark"><img src="assets/brand.png" alt=""></span>
-      <span><b>EMBOD·INDEX</b></span>
+      <span><b>机器人行业图谱</b></span>
     </a>
     <nav class="tabs" id="tabs" aria-label="视图"></nav>
     <div class="tools">
@@ -491,6 +516,15 @@ table.rd .cum{font-size:12px;color:var(--ink-faint);margin-top:5px}
       </div>
     </header>
     <div class="body" id="imBody"></div>
+  </section>
+</div>
+<div class="modal-layer" id="axisModalLayer" hidden>
+  <section class="modal" role="dialog" aria-label="路线分歧依据" tabindex="-1">
+    <header>
+      <div class="t"><b id="axTitle"></b><span id="axSub"></span></div>
+      <div class="btns"><button data-axclose title="关闭">×</button></div>
+    </header>
+    <div class="body" id="axBody"></div>
   </section>
 </div>
 <div class="modal-layer" id="fbModalLayer" hidden>
@@ -3843,7 +3877,7 @@ window.PAGE_DATA = {
    ],
    "pos": "Vbot ATOM 为生活空间设计的人形具身智能终端（2026-08-19 WRC 首次亮相并开放预订）；身高 160cm/臂展 180cm/腿长 95cm、单臂操作半径 80cm；31 本体自由度（头 2＋双臂 14＋腰 3＋双腿 12）；面向家庭/零售/办公/公共服务；个人/企业/开发者三版本，预计 2026 年底开始交付（截至 11-22 未交付、定价未公布）。",
    "spec": "主控地瓜机器人旭日 S100P、128TOPS 端侧算力（大模型推理与运控并发、不依赖云端）；面部屏幕＋耳部灯效交互、大面积织物包覆、静音足底；全栈自研＋Embodied Genome 三模型；第三方目录另载最高 4km/h、负载 6kg、续航 2h/充电（非官方口径，待校验）。",
-   "specNote": "消费级四足天花板与技术壁垒低于通用人形；ATOM 定价未公布、年底交付承诺为风险点（2026-11-22 复核：已开放预订，较旧记『预售未交付/交付未定』更新）。 2026-12-08 江特电机公告：原拟 1 亿增资维他动力未按期交割（未签正式协议/未付款），交易存不确定性、或改产业基金间接投资；ATOM 交付承诺不受该公告直接改变，仍预计年底交付。",
+   "specNote": "消费级四足天花板与技术壁垒低于通用人形；ATOM 定价未公布、年底交付承诺为风险点（2026-11-22 复核：已开放预订，较旧记『预售未交付/交付未定』更新）。 2026-12-08 江特电机公告：原拟 1 亿增资维他动力未按期交割（未签正式协议/未付款），交易存不确定性、或改产业基金间接投资；ATOM 交付承诺不受该公告直接改变，仍预计年底交付。 2026-12-18/19 地平线技术生态大会演示：搭载 HoloMotion-2 完成乒乓连续回球（厂商口径，尚不能大范围移动）；「年底交付」承诺本周未见启动交付官宣。",
    "hw": {
     "本体材料": {
      "v": "身体大面积织物包覆；静音足底设计降低室内移动噪声",
@@ -3910,7 +3944,8 @@ window.PAGE_DATA = {
      "src": "web",
      "ref": "行业公开资料整理（截至 2026-11-12）"
     }
-   }
+   },
+   "d": "2026-12-20"
   },
   {
    "id": "r2",
@@ -5358,6 +5393,16 @@ window.PAGE_DATA = {
    "summary": "2026-11-18 补录：以官网新闻与财报口径为准——2026-11-17 周剑 APEC 分享「人形机器人赋能亚太制造业转型升级」；11-11 携手永达首批 400 台超仿生人形机器人 U1 Pro 采购合同落地；11-09 与天翼电信终端全面战略合作；11-06 张艺谋操刀、与新华社联手打造全球首个仿生人形机器人新闻主播；09-21 发布《人形机器人科技伦理治理白皮书》（称全球首部）。财务侧 2026H1 营收 12.69 亿（+104.2%）、毛利率 44.7%、净亏 3.39 亿；全尺寸人形 2026H1 收入 5.90 亿/921 台、均价约 64 万。",
    "events": [
     {
+     "d": "2026-12-16",
+     "t": "Walker S3 在柳州超级智慧工厂下线生产（12-16 首次披露、12-15 记者进厂实测）：演示腰部 332° 旋转、单膝跪地「屈膝顶撑」等动作（地方媒体/厂商口径）。与在库 12-13 救援训练视频为不同事件（产线下线 vs 能力演示）",
+     "conf": "single",
+     "src": [
+      "https://www.lzdaily.com.cn/news/article_view.ashx?id=149049",
+      "https://www.lzdaily.com.cn/news/article_view.ashx?id=149489"
+     ],
+     "ref": "柳州新闻网 12-16/12-19 两篇同源，未见独立第二源（单源待校验）"
+    },
+    {
      "d": "2026-12-11",
      "t": "收报 63.100 港元，涨 0.40%，成交额 4.78 亿港元（763.06 万股）（证券之星 12-11 收盘稿）；换手率 1.73%、总市值 318.88 亿港元、PE 亏损（富途 TTM/静均「亏损」，证券之星静态 -45.34；收盘稿本身不含市值/换手/PE，三项经富途/东财/证券之星个股页快照补证，注明）。本周最后交易日为 12-11（周五），12-12/12-13 周末休市；行情页为动态页面，抓取日 2026-12-13。与在库 12-04（58.450）为不同交易日",
      "conf": "confirmed",
@@ -5596,6 +5641,17 @@ window.PAGE_DATA = {
    "summary": "2026-11-18 补录：以官网与财报口径为准——2026-08-19 登陆科创板（发行价 150.80 元，开盘 1100 元 +629.44%，收盘 845 元，总市值 3417.72 亿）；2026-11-11 收 765 元、市值约 3094 亿、PE(TTM) 约 552 倍。2025 营收 16.99 亿（+332.6%）、归母 +2.78 亿、毛利率 60.44%；2026 前三季营收 18.17 亿（+55.71%）、归母 3.87 亿（+270.54%），但扣非 3.49 亿（-18.78%）、经营现金流 1.94 亿（-54.69%）、Q3 归母 -17.37%。产品侧官网确认人形 H2-X/G1/R1/H2/H1、四足 As2/Go2/Go1/A1 与 A2/B2/B1/AlienGo、灵巧手 Dex 系列、UnifoLM 开源。",
    "events": [
     {
+     "d": "2026-12-15",
+     "t": "晚间公告（编号 2026-008，12-14 董事会审议通过）：拟使用最高不超过 35 亿元闲置募集资金（含超募）进行阶段性现金管理，限保本型产品、单项期限不超过 12 个月、不得质押或用于证券投资，额度 12 个月内循环滚动；同批公告拟以募集资金置换已投入募投项目的自筹资金 1.57 亿元及发行费用 3870.02 万元（合计约 1.96 亿元）。35 亿约占 IPO 募资净额 59.17 亿元的 59%，引发「募资 60 亿理财 35 亿、前三季研发仅 2.63 亿」争议；12-16 公司证券部回应「35 亿为最高额度，将随募投进度调整」（公司口径，与公告并存）",
+     "conf": "confirmed",
+     "src": [
+      "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-16/688836_20261216_1PEU.pdf",
+      "https://www.yicai.com/news/103492847.html",
+      "https://finance.caixin.com/2026-12-18/102516907.html"
+     ],
+     "ref": "上交所公告原文 + 第一财经 + 财新；证券部回应为公司口径"
+    },
+    {
      "d": "2026-12-11",
      "t": "收报 736.00 元，涨 1.25%（+9.12 元），成交额 24.44 亿元，换手率 11.15%，总市值 2976.86 亿元（上交所快照/中财网/金融界/证券时报·数据宝稿交叉证实；富途/证券时报行情页抓取为空壳，改经静态快照补核，抓取日 2026-12-13）。本周最后交易日为 12-11（周五），12-12/12-13 周末休市。PE 口径冲突并存：富途 TTM 531.02/静态 1069.77 vs 动态 577.37（东财）/577.39（金融界）——指标定义不同非事实分歧，并存展示不选边（沿用 12-04/11-27 标注口径）。与在库 12-04（708.98）、11-27（798.70）为不同交易日",
      "conf": "conflict",
@@ -5829,6 +5885,27 @@ window.PAGE_DATA = {
   "agibot": {
    "summary": "2026-11-18 补录：以官网新闻与发布口径为准——2026-11-06 上海徐汇便利店试炼（6 台 G2 24 小时，完成 1730 项任务、6 台中 4 台通过评估，全程直播 200 万+ 观看）；10-29 GO-3 Preview 发布（登顶 RoboDojo/RoboTwin/RoboColiseum，称将完全开源）；10-28 Innovation Day 提出 Worken（Work+Token）并同场发布 AHA3、GO-3 Preview、WITA-Omni、G2 Max 与 Link-U OS 1.0；10-26 Genie Studio 2.0（新任务环境最快 7 天完成初始部署与验证）；10-23 AGIBOT WORLD Release 4『Physical Reasoning』开源。量产 2025-01 千台 → 2026-09 累计 2 万台；2026H1 出货 9700 台（另有 8600/8400 台口径）。",
    "events": [
+    {
+     "d": "2026-12-18",
+     "t": "2026 合作伙伴大会在澳门科学馆举行（300 余人参会），澳门科学馆智能科技厅（具身智能体验区）正式开放；基于 12-04 与横琴/澳门经科局框架协议，推进场景示范、横琴产线、实训基地、国际市场四方向对接（12-04 协议已收录，本条为落地活动）",
+     "conf": "confirmed",
+     "src": [
+      "https://www.cnstock.com/commonDetail/844598",
+      "https://www.nfnews.com/content/16VLEeZqyr.html",
+      "https://www.kankanews.com/detail/xMwLG7367QD"
+     ],
+     "ref": "上海证券报 + 南方+ + 看看新闻"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "联合创始人、联席总裁熊彦当选开放原子开源基金会人形机器人开源社区工作委员会主席；智元推进灵渠 OS 向基金会捐赠，拟开放「经量产验证的 2 亿行代码、5000 多个生态软件包」（捐赠意向 10 月底已宣布，本周新披露人事落地与代码规模口径，厂商口径）",
+     "conf": "confirmed",
+     "src": [
+      "http://www.zqrb.cn/tmt/tmthangye/2026-12-18/A1797597579438.html",
+      "https://finance.eastmoney.com/a/202612183959312279.html"
+     ],
+     "ref": "证券日报 + 东方财富；代码规模为厂商口径"
+    },
     {
      "d": "2026-12-08",
      "t": "智元×均普智能（PIA Automation）×西门子三方概念验证（PoC）项目在西门子德国安贝格（Amberg）工厂落地（官网发布 12-08，事件「近日」）：继电器产线连接器触片/塑料外壳上料、多 SKU 料盒料箱搬运倒料；受测本体为精灵 G2（I-Bot 2.0），均普牵头交付、智元技术支持，配 3D 相机+激光雷达融合感知；西门子管理层与员工积极评价。尚处概念验证阶段，下一步 CE 合规+产线控制系统通信打通，未完成部署态。智元官网原文已核，官方单方说明高置信入库（标注官方口径）；在库无西门子/均普条目",
@@ -6150,6 +6227,15 @@ window.PAGE_DATA = {
   "galbot": {
    "summary": "2026-11-12 复核：官网新闻止于 10-01（IROS 2026 专项最佳论文）；资本侧可核验口径为 2026-03 再融 25 亿元、公司称人形领域估值最高未上市企业；赛事侧 8 月人形机器人运动会包揽家庭/餐饮/商超三大最难赛项金牌（官方口径）；产品侧银河星仔（ET1）9-3 开启预订、官网未公开售价；零售侧 9-28 上海老百姓大药房徐汇店日均履单 400-500 单。10-26 融资与 10-31 停止出货传闻因来源失效已删除。",
    "events": [
+    {
+     "d": "2026-12-14",
+     "t": "上海证券报刊发王鹤专访：具身智能竞争重在打通技术与商业闭环，提出数据「五层金字塔」（互联网数据→人类数据→可交互环境数据等分层），强调中国供应链与场景优势（王鹤口径）。与在库 12-19「2027 洗牌年」为不同场合表态，不重复",
+     "conf": "single",
+     "src": [
+      "https://www.cnstock.com/commonDetail/842337/"
+     ],
+     "ref": "上海证券报 12-14 独家专访（单源待校验）"
+    },
     {
      "d": "2026-12-09",
      "t": "2026 全球生态大会在北京中关村展示中心（颐和厅）举行（举办地经南方周末/中青网/证券日报/新京报/北京商报多源确证；证券之星「在沪」为误写不采）。发布：WAM 0.5 世界动作模型、AstraBrain URA 跨本体真机强化学习（真机调试从数周缩至 10 分钟内，厂商口径）、RoboPSer 连续手内操作、AstraBrain Agent+银河七巧 Kitt 开发者平台；宣布投入 10 亿元建二开生态、培育 1 万名开发者；ET1「银河星仔」定位物理世界原生智能体机器人（厂商口径）；首次揭晓全尺寸双足人形机器人（命名/参数/量产时间未公布）；新一代太空舱 Store Plus+ 及四大行业方案。签约名单（宁德时代/联通北京/北燃/波司登/正大）仅雷峰网单源，官方通稿只写「三方向签联盟」未点名——名单部分单源待校验；阿尔特入盟另有人民财讯佐证；宣武医院联合实验室为既有合作（北京商报 12-09 亦提及，非新设）；转笔 25-30 分钟仅雷峰网单源。ncsti.gov.cn 源 403 不可达，已换可达媒体源。本周重大发布",
@@ -7170,6 +7256,17 @@ window.PAGE_DATA = {
    "summary": "2026-11-18 补录：官网实为 vbot.cn（2026-11-22 核验可达并补全大头/ATOM 产品卡；旧记 vbot.com JS 渲染不可确认系域名误记）。2024-12-09 成立，前地平线/理想团队；大头机器狗 ¥12,988（权益价 ¥9,988）首销 6540 台近亿元、2026-05-08 交付首批 500 台；EDU ¥39,988/EDU-W ¥49,988/DEV ¥22,988；ATOM 人形 2026-08-19 开放预订、预计年底交付（截至 11-22 未交付、定价未公布）。2025 营收 4.85 万/净亏 6393 万；2026H1 营收 1093.72 万/净亏 5006 万（增资公告）；四轮超 7 亿，2026-10 增资投前估值 30 亿；2026H1 全球四足份额约 6%（宇树 52%）。",
    "events": [
     {
+     "d": "2026-12-18",
+     "t": "2026 地平线技术生态大会：Vbot ATOM 人形机器人搭载地平线 HoloMotion-2 全身运控模型，对三台发球机连续出球完成正反手切换连续回球演示；ATOM 全身 31 自由度、握拍手臂 7 自由度，上层策略仅需输入手部目标位置/三维击球点即可生成全身协同动作（厂商口径）。Vbot 官方微博 12-18 首发实测视频、地平线官方 12-19 发布。HoloMotion-2 模型本身 12-01 已发布（旧事不混入）；「最长连续 18 次回球」为单源未证实不采用；官方未公布回球成功率；现场体验称尚不能大范围移动、仅回击身前来球",
+     "conf": "confirmed",
+     "src": [
+      "https://m.weibo.cn/detail/5377586364418946",
+      "https://m.weibo.cn/detail/5377931836920009",
+      "https://www.eet-china.com/mp/a547757.html"
+     ],
+     "ref": "Vbot/地平线双方官方微博 + 电子工程专辑；演示为厂商口径"
+    },
+    {
      "d": "2026-12-08",
      "t": "江特电机 12-08 进展公告（董事会审议 10-12）：原拟 1 亿元增资维他动力（认购 58,815 元注册资本、持股 3.0303%；关联方另 2 亿/11.76 万注册资本/6.0606%，合计 3 亿、对应投前估值 30 亿，算术一致）未按期交割，尚未签署正式增资/股东协议、未支付任何款项，交易存不确定性，后续或改以产业基金形式间接投资（尚处筹划）。上市公司公告，证券日报+钛媒体+深圳商报多源 confirmed；系在库「10 月增资投前 30 亿」的负面新进展，不重复计增资本身。达晨宣传「9988 元/1.3 万台」单源未证实不录",
      "conf": "confirmed",
@@ -7941,6 +8038,17 @@ window.PAGE_DATA = {
    "summary": "2026-12-20 建档：按特斯拉股东会/财报官方口径与独立媒体交叉核验。Optimus 无独立融资与营收披露，规格表未发布；数据路线存在「弃动捕」与「仍招动捕数采岗」两种口径，并列保留。",
    "events": [
     {
+     "d": "2026-12-14",
+     "t": "官方宣布（@TeslaCharging，奥斯汀当地时间）两座 Robotaxi 专用私人超充站投用：96＋24＝120 个车位，V4 桩峰值 500kW，围栏封闭、普通车主不可用（厂商口径）。属 Robotaxi 配套基建而非机器人本体事件，与在库 12-17「马斯克认同 Optimus 为 Cybercab 清洁」叙事配套；官方未宣布 Optimus 已进驻",
+     "conf": "confirmed",
+     "src": [
+      "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
+      "https://www.neoteo.com/en/tesla-announces-two-robotaxi-only-supercharger-sites-in-austin",
+      "https://www.itbear.com.cn/html/2026-12/1631412.html"
+     ],
+     "ref": "官方账号宣布 + Teslarati/Neoteo/ITBear 独立媒体"
+    },
+    {
      "d": "2026-12-18",
      "t": "官网曝光 22 个 Optimus 数据采集岗，需佩戴动捕设备日行约 7 小时——与 2025-08「弃动捕服转第一视角视频」报道口径并存",
      "conf": "single",
@@ -8122,13 +8230,14 @@ window.PAGE_DATA = {
    "events": [
     {
      "d": "2026-12-16",
-     "t": "公布 HMGMA 一周 POC：零件排序端到端完成率 98%、干预率 9.5%（约 20 分钟一次），单件 1–2 分钟；三层 AI 栈 S0/S1/S2＋Gemini ER，官方称目标提速 2 倍",
+     "t": "公布 HMGMA 一周 POC：零件排序端到端完成率 98%、干预率 9.5%（约 20 分钟一次），单件 1–2 分钟；三层 AI 栈 S0/S1/S2＋Gemini ER，官方称目标提速 2 倍；补充（Seoul Economic Daily 12-17 英文稿）：同场视频支持自然语言下达/调整任务，掉落零件自主放入异常处理架",
      "conf": "confirmed",
      "src": [
       "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
-      "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"
+      "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "https://en.sedaily.com/business/2026/12/17/boston-dynamics-unveils-upgraded-atlas-handling-continuous"
      ],
-     "ref": "官方博客 + The Robot Report"
+     "ref": "官方博客 + The Robot Report + Seoul Economic Daily 12-17（细节补充）"
     },
     {
      "d": "2026-12-15",
@@ -8222,13 +8331,15 @@ window.PAGE_DATA = {
    "events": [
     {
      "d": "2026-12-16",
-     "t": "业务更新：客户管线 30→40 家、2026 新增 8 个站点、GXO 增两站点、AGCO 签约、Nyobolt 快充电池、匹兹堡新中心；Digit 5 承诺订单超 3 亿美元；五年可服务市场约 90 亿美元（厂商口径）",
+     "t": "业务更新：客户管线 30→40 家、2026 新增 8 个站点、GXO 增两站点、AGCO 签约、Nyobolt 快充电池、匹兹堡新中心；Digit 5 承诺订单超 3 亿美元；五年可服务市场约 90 亿美元（厂商口径）；同场电话会补充（公司口径）：40 家管线对应约 2.8 万台潜在需求、2026 调整后运营费用约 1.75 亿美元、2027 年底前最多 25 个项目落地",
      "conf": "confirmed",
      "src": [
       "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
-      "https://news.10jqka.com.cn/20261217/c682972001.shtml"
+      "https://news.10jqka.com.cn/20261217/c682972001.shtml",
+      "https://www.zhidx.com/p/621130.html",
+      "https://reportify.cn/transcripts/1330833065140031488"
      ],
-     "ref": "官方公告 + 同花顺"
+     "ref": "官方公告 + 同花顺 + 智东西/电话会纪要（数据补充）"
     },
     {
      "d": "2026-12-15",
@@ -9842,6 +9953,104 @@ window.PAGE_DATA = {
      "ref": "Netlify Forms 官方文档：单次提交≤8MB、每文件字段一个文件"
     }
    ]
+  },
+  {
+   "week": "2026-W51",
+   "date": "2026-12-20",
+   "added": [
+    {
+     "type": "新增",
+     "title": "宇树：拟最高 35 亿元闲置募资现金管理（公告 2026-008）",
+     "original": "12-15 晚公告：拟最高 35 亿元闲置募集资金（含超募）现金管理，保本型、≤12 个月、不得质押/证券投资、12 个月循环滚动；同批置换自筹 1.57 亿＋发行费用 3870.02 万（合计约 1.96 亿）；约占募资净额 59.17 亿的 59%，引发「募资 60 亿理财 35 亿、前三季研发仅 2.63 亿」争议；12-16 证券部回应最高额度口径（公司口径）",
+     "src": "上交所公告 + 第一财经 + 财新",
+     "ref": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-16/688836_20261216_1PEU.pdf ; https://www.yicai.com/news/103492847.html ; https://finance.caixin.com/2026-12-18/102516907.html"
+    },
+    {
+     "type": "新增",
+     "title": "智元：熊彦当选开放原子人形机器人开源社区工委会主席，灵渠 OS 捐赠推进",
+     "original": "12-18 熊彦当选工委会主席；灵渠 OS 拟开放「经量产验证的 2 亿行代码、5000 多个生态软件包」（捐赠意向 10 月底已宣布，本周新披露人事与规模口径，厂商口径）",
+     "src": "证券日报 + 东方财富",
+     "ref": "http://www.zqrb.cn/tmt/tmthangye/2026-12-18/A1797597579438.html ; https://finance.eastmoney.com/a/202612183959312279.html"
+    },
+    {
+     "type": "新增",
+     "title": "智元：澳门合作伙伴大会＋科学馆智能科技厅开放",
+     "original": "12-18 大会在澳门科学馆举行（300 余人），智能科技厅开放；基于 12-04 横琴/澳门经科局框架协议推进四方向对接（协议已收录，本条为落地活动）",
+     "src": "上海证券报 + 南方+ + 看看新闻",
+     "ref": "https://www.cnstock.com/commonDetail/844598 ; https://www.nfnews.com/content/16VLEeZqyr.html ; https://www.kankanews.com/detail/xMwLG7367QD"
+    },
+    {
+     "type": "新增",
+     "title": "优必选：Walker S3 柳州超级智慧工厂下线（单源）",
+     "original": "12-16 首次披露（12-15 记者进厂实测）：Walker S3 柳州下线生产，腰部 332° 旋转、屈膝顶撑演示（地方媒体/厂商口径）；与 12-13 救援视频为不同事件",
+     "src": "柳州新闻网 12-16/12-19（两篇同源，单源待校验）",
+     "ref": "https://www.lzdaily.com.cn/news/article_view.ashx?id=149049 ; https://www.lzdaily.com.cn/news/article_view.ashx?id=149489"
+    },
+    {
+     "type": "新增",
+     "title": "维他动力：ATOM×地平线 HoloMotion-2 乒乓连续回球演示",
+     "original": "12-18/19 地平线技术生态大会：ATOM（31 自由度、握拍臂 7 自由度）搭载 HoloMotion-2 对三台发球机正反手切换连续回球（厂商口径）；HoloMotion-2 模型 12-01 已发布不混入；「18 次回球」单源未证实不采用；尚不能大范围移动",
+     "src": "Vbot/地平线官方微博 + 电子工程专辑",
+     "ref": "https://m.weibo.cn/detail/5377586364418946 ; https://m.weibo.cn/detail/5377931836920009 ; https://www.eet-china.com/mp/a547757.html"
+    },
+    {
+     "type": "新增",
+     "title": "特斯拉：奥斯汀两座 Robotaxi 专用超充站投用（120 车位）",
+     "original": "12-14（奥斯汀当地）@TeslaCharging 官宣：96＋24＝120 车位、V4 桩 500kW、围栏封闭普通车主不可用（厂商口径）；Robotaxi 基建非本体事件，与 Optimus 清洁 Cybercab 叙事配套，官方未宣布 Optimus 进驻",
+     "src": "Teslarati + Neoteo + ITBear（官方账号宣布）",
+     "ref": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/ ; https://www.neoteo.com/en/tesla-announces-two-robotaxi-only-supercharger-sites-in-austin ; https://www.itbear.com.cn/html/2026-12/1631412.html"
+    },
+    {
+     "type": "新增",
+     "title": "银河通用：王鹤上证报专访「数据五层金字塔」（单源）",
+     "original": "12-14 上证报专访：竞争重在打通技术与商业闭环，数据「五层金字塔」分层，强调中国供应链与场景优势（王鹤口径）；与 12-19「洗牌年」为不同场合",
+     "src": "上海证券报 12-14（单源待校验）",
+     "ref": "https://www.cnstock.com/commonDetail/842337/"
+    },
+    {
+     "type": "补充",
+     "title": "波士顿动力 HMGMA POC（12-16）细节补充",
+     "original": "SED 12-17 英文稿：同场视频支持自然语言下达/调整任务、掉落零件自主放入异常处理架（并入既有条目，不新增）",
+     "src": "Seoul Economic Daily 12-17",
+     "ref": "https://en.sedaily.com/business/2026/12/17/boston-dynamics-unveils-upgraded-atlas-handling-continuous"
+    },
+    {
+     "type": "补充",
+     "title": "Agility 业务更新（12-16）电话会数据补充",
+     "original": "40 家管线≈2.8 万台潜在需求、2026 调整后运营费用约 1.75 亿美元、2027 年底前最多 25 个项目落地（公司口径，并入既有条目）",
+     "src": "智东西 + 电话会纪要",
+     "ref": "https://www.zhidx.com/p/621130.html ; https://reportify.cn/transcripts/1330833065140031488"
+    },
+    {
+     "type": "结构",
+     "title": "情报卡与速览同步本周更新",
+     "original": "宇树/智元/优必选/维他动力/特斯拉五卡 latest＋brief 换为本周事件；银河通用 latest 保持 12-19 洗牌年并加 12-14 专访互见；ATOM 产品档案 specNote 补演示与交付状态",
+     "src": "站内本轮已核验事件",
+     "ref": ""
+    },
+    {
+     "type": "结构",
+     "title": "「新」标扩展至全部板块",
+     "original": "产品矩阵/硬件构成/场景矩阵按产品更新日期、技术架构/总览卡片/场景公司卡按公司更新日期、路线分歧依据按立场更新日期、产品详情弹窗按产品与事件日期渲染「新」标，窗口与速览一致（asOf 前 14 天）；本周仅 ATOM 产品档案有正文更新（d=2026-12-20），其余板块内容未改动不标，避免假「新」；后续每周写入须同步维护 d 字段（已写入 UPDATE_PROMPT 8a）",
+     "src": "站内模板改造",
+     "ref": ""
+    },
+    {
+     "type": "结构",
+     "title": "界面改版：三个板块按公司分组加框＋公司级「新」标自动化＋分歧依据改浮窗",
+     "original": "产品矩阵按公司分组、每组加公司色外框（组头显示公司名与产品数）；技术架构每公司链路卡外包公司色框；硬件矩阵去掉「公司」列、改为公司组头行分组；公司级「新」标不再依赖手工日期，自动跟随该公司动态最新事件日期（14 天窗口）；路线分歧的长文依据列表移除，改为锚定胶囊旁的悬浮卡：鼠标悬停公司胶囊即在其旁弹出立场与依据卡片（可移入卡片阅读，移出自动收起，无遮罩不挡页面）；点击后卡片常驻，点 × 或 Esc 关闭并回到原胶囊；滚动与窗口缩放时卡片跟随胶囊重定位",
+     "src": "本轮 UI 改版",
+     "ref": ""
+    },
+    {
+     "type": "结构",
+     "title": "站点更名为「机器人行业图谱」",
+     "original": "页眉品牌、浏览器标题、分享元信息、结构化数据与引用文案统一由 EMBOD·INDEX 改为「机器人行业图谱」；canonical/og/引用网址同步指向 GitHub Pages 主站；页面描述修正为 18 家公司、40 款产品现状（原文案仍写 12 家/31 款且含已删除的百度）",
+     "src": "本轮 UI 调整",
+     "ref": ""
+    }
+   ],
+   "removed": []
   }
  ],
  "pending": [
@@ -9924,6 +10133,30 @@ window.PAGE_DATA = {
    "src": "网易/新浪 12-13（公司未回应）",
    "ref": "https://egs.stcn.com/news/detail?id=2371903",
    "why": "建议归属 industry（它石智航）。单源传闻、公司未回应，按「查不到不写」pending。【编辑决策 2026-12-13：暂存待核，下周核公司官方确认；ref 暂借股改报道页，CFO 原文直链待补】"
+  },
+  {
+   "type": "生态合作",
+   "title": "吴江具身智能机器人 6S 店与创新实验室签约（智元合作商项目）",
+   "original": "12-18 吴江具身智能机器人 6S 店与创新实验室项目签约，由智元合作商奇点纪元打造，预计 2027 年初运营（苏州市政府 12-19 发布，政府官方口径）。",
+   "src": "苏州市人民政府 12-19",
+   "ref": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/142a50610d2941488c65bada46737a56.shtml",
+   "why": "建议归属 dyn.agibot（生态）或 industry。主体为合作商奇点纪元而非智元本体动作，低优先。【编辑决策 2026-12-20：用户确认按草稿默认暂存】"
+  },
+  {
+   "type": "政务交流",
+   "title": "商务部投资促进局赴银河通用交流（唐颂）",
+   "original": "12-16 商务部投资促进局副局长唐颂赴银河通用交流，探讨海外市场布局与国际合作诉求（12-17 官方披露）。",
+   "src": "中国投资指南网（商务部投资促进事务局）12-17",
+   "ref": "https://fdi.mofcom.gov.cn/come-zonghe-con.html?id=49439",
+   "why": "建议归属 dyn.galbot。政务交流新闻价值有限，低优先。【编辑决策 2026-12-20：用户确认按草稿默认暂存】"
+  },
+  {
+   "type": "行业事件",
+   "title": "丰田 Technology Day：拟对外销售工厂自动化（FA）系统",
+   "original": "12-18~19（日本时间）丰田 Technology Day 披露机器人商业化路线图：未来向外部企业出售整套工厂自动化（FA）系统及单台机器人（厂商口径）。「40 万台、2028 年起年投 1 万亿日元」为 9 月旧计划复述，仅「对外销售 FA 系统」为新口径。与波士顿动力仅 TRI 合作背景间接相关。",
+   "src": "The AI Insider 12-19 + 新浪财经 12-20",
+   "ref": "https://theaiinsider.tech/2026/12/19/toyotas-robotics-ambitions-from-factory-floor-to-commercialization/ ; https://finance.sina.com.cn/wm/2026-12-20/doc-inketzcv8304988.shtml",
+   "why": "丰田非 18 家监控公司，建议归属 industry 或不收，待编辑裁量。【编辑决策 2026-12-20：用户确认按草稿默认暂存】"
   }
  ],
  "intel": {
@@ -9970,17 +10203,17 @@ window.PAGE_DATA = {
      "d": "2026-11-17",
      "ref": "APEC 工商领导人峰会（深圳）"
     },
-    "brief": "完成收购锋龙股份 43.01% 股权，实现 A 股控股。",
+    "brief": "Walker S3 在柳州超级智慧工厂下线生产（单源）。",
     "latest": {
-     "t": "2023-12 港股上市（9880.HK）；2026-03-11 锋龙股份 29.99% 协议转让过户＋04-23 要约收购，合计持股 43.01% 实现 A 股控股（周剑任锋龙董事长）；2025-11 第六次配售募资约 31 亿港元（75% 用于产业链并购）。",
-     "d": "2026-12-14",
-     "conf": "confirmed",
+     "t": "Walker S3 在柳州超级智慧工厂下线生产（12-16 首次披露）：腰部 332° 旋转、单膝跪地「屈膝顶撑」等演示（地方媒体/厂商口径，单源待校验）",
+     "d": "2026-12-16",
+     "conf": "single",
      "src": [
-      "https://24h.jrj.com.cn/2026-12-14204659498907.shtml",
-      "https://www.dahecube.com/article.html?artid=266036"
+      "https://www.lzdaily.com.cn/news/article_view.ashx?id=149049",
+      "https://www.lzdaily.com.cn/news/article_view.ashx?id=149489"
      ],
-     "ref": "公告转述+媒体互证",
-     "dim": "funding"
+     "ref": "柳州新闻网两篇同源，未见独立第二源",
+     "dim": "products"
     }
    },
    {
@@ -10024,16 +10257,18 @@ window.PAGE_DATA = {
      "d": "2026-12-10",
      "ref": "杭州国际人工智能开放创新会议"
     },
-    "brief": "开源机器人技能框架 Unitree RobotSkills。",
+    "brief": "拟最高 35 亿元闲置募资做现金管理，引发「理财」争议。",
     "latest": {
-     "t": "G1/G1+（8.5 万元起，全球最畅销人形，累计下线 1–2 万台为媒体口径）；R1（2026-06 降价至 2.99 万起现货）；Go2 机器狗、H2 仿生人脸人形；Unitree RobotSkills 技能框架（2026-12-11 开源）。",
-     "d": "2026-12-11",
+     "t": "12-15 晚公告（2026-008）：拟最高 35 亿元闲置募集资金做现金管理（保本型、≤12 个月、循环滚动），同批置换自筹资金及发行费用约 1.96 亿元；约占募资净额 59.17 亿的 59%，引发「募资 60 亿理财 35 亿」争议，12-16 证券部称系最高额度、随募投进度调整（公司口径）",
+     "d": "2026-12-15",
      "conf": "confirmed",
      "src": [
-      "https://www.unitree.com/cn/g1"
+      "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-16/688836_20261216_1PEU.pdf",
+      "https://www.yicai.com/news/103492847.html",
+      "https://finance.caixin.com/2026-12-18/102516907.html"
      ],
-     "ref": "在售价格官网口径；下线台数与 RobotSkills 复用本站已核实条目",
-     "dim": "products"
+     "ref": "上交所公告 + 第一财经 + 财新",
+     "dim": "funding"
     }
    },
    {
@@ -10077,17 +10312,20 @@ window.PAGE_DATA = {
      "d": "2026-10-29",
      "ref": "2026 智元创新日；收入为公司自述口径"
     },
-    "brief": "披露新一轮数十亿元融资，投后估值超 600 亿元。",
+    "brief": "熊彦当选开放原子工委会主席；澳门合作伙伴大会举行。",
     "latest": {
-     "t": "2026-12-01 披露新一轮数十亿元融资、投后估值超 600 亿元（国家人工智能大基金、国泰海通、正大、复星、鱼跃医疗等）；10 月中旬上一轮约 15 亿、估值约 500 亿；07-24 启动港股上市筹备。",
-     "d": "2026-12-01",
+     "t": "12-18 熊彦当选开放原子人形机器人开源社区工委会主席，灵渠 OS 捐赠推进、拟开放 2 亿行代码/5000 余软件包（厂商口径）；同日澳门合作伙伴大会（300 余人）举行、澳门科学馆智能科技厅开放",
+     "d": "2026-12-18",
      "conf": "confirmed",
      "src": [
-      "https://m.caijing.com.cn/s/202612/5195198",
-      "https://www.stcn.com/article/detail/4363336.html"
+      "http://www.zqrb.cn/tmt/tmthangye/2026-12-18/A1797597579438.html",
+      "https://finance.eastmoney.com/a/202612183959312279.html",
+      "https://www.cnstock.com/commonDetail/844598",
+      "https://www.nfnews.com/content/16VLEeZqyr.html",
+      "https://www.kankanews.com/detail/xMwLG7367QD"
      ],
-     "ref": "「数十亿」保留模糊口径",
-     "dim": "funding"
+     "ref": "证券日报 + 东方财富 + 上证报 + 南方+ + 看看新闻",
+     "dim": "products"
     }
    },
    {
@@ -10137,7 +10375,7 @@ window.PAGE_DATA = {
      "src": [
       "https://www.163.com/dy/article/LEH30P9B05199DKK.html"
      ],
-     "ref": "经济观察报采访见报；2028 预判复用本站 W50 已核实条目",
+     "ref": "经济观察报采访见报；2028 预判复用本站 W50 已核实条目；另 12-14 上证报专访「数据五层金字塔」已入动态板块（单源）",
      "dim": "speech"
     }
    },
@@ -10344,17 +10582,18 @@ window.PAGE_DATA = {
      "d": "2026-05-11",
      "ref": "Pre-A 融资官宣发言"
     },
-    "brief": "江特电机拟 1 亿元增资未按期交割，双方仍在协商。",
+    "brief": "ATOM 搭载 HoloMotion-2 演示乒乓连续回球。",
     "latest": {
-     "t": "2026-05-11 Pre-A 轮近 5 亿元（东方嘉富/华泰紫金/复星锐正联合领投，尚颀/高瓴/今日资本/BV 百度风投跟投），累计超 7 亿；2026-10 江特电机拟 1 亿增资（投前估值 30 亿）——12-08 公告未按期交割、仍在协商。",
-     "d": "2026-12-08",
+     "t": "12-18/19 地平线技术生态大会：ATOM 搭载 HoloMotion-2 对三台发球机完成正反手切换连续回球演示（双方官方微博＋电子工程专辑；厂商口径，尚不能大范围移动；「18 次回球」单源未证实不采用）",
+     "d": "2026-12-18",
      "conf": "confirmed",
      "src": [
-      "https://www.stcn.com/article/detail/3902691.html",
-      "https://www.ifnews.com/article/2026/12/08/892658.html"
+      "https://m.weibo.cn/detail/5377586364418946",
+      "https://m.weibo.cn/detail/5377931836920009",
+      "https://www.eet-china.com/mp/a547757.html"
      ],
-     "ref": "",
-     "dim": "funding"
+     "ref": "Vbot/地平线官方微博 + 电子工程专辑",
+     "dim": "products"
     }
    },
    {
@@ -10546,18 +10785,19 @@ window.PAGE_DATA = {
      ],
      "d": "2026-12-17"
     },
-    "brief": "马斯克：Optimus 规模化生产目标 2027 年四季度，量产难度至少是设计原型的十倍。",
+    "brief": "奥斯汀两座 Robotaxi 专用超充站投用（120 车位）。",
     "hasProfile": true,
     "latest": {
-     "t": "无独立融资。2026-12-03 股东大会：规模化生产目标 2027Q4、2027 年底前后外部交付；马斯克称 Optimus 长期或贡献约 80% 营收。冲突口径：Q1 财报会（04-22）称 7 月底–8 月启动组装 vs 供应链报道称 8 月已小批量 SOP；Q3 财报会称 2027 周产 2 万台「还需一年或更长」。",
-     "d": "2026-12-17",
-     "conf": "conflict",
+     "t": "12-14（奥斯汀当地）官方宣布两座 Robotaxi 专用超充站投用：96＋24＝120 车位、V4 桩 500kW、围栏封闭普通车主不可用（厂商口径）；属 Robotaxi 基建，与 Optimus 清洁 Cybercab 叙事配套，官方未宣布 Optimus 进驻",
+     "d": "2026-12-14",
+     "conf": "confirmed",
      "src": [
-      "https://finance.eastmoney.com/a/202612173957811024.html",
-      "https://m.hexun.com/stock/2026-12-06/225384242.html"
+      "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
+      "https://www.neoteo.com/en/tesla-announces-two-robotaxi-only-supercharger-sites-in-austin",
+      "https://www.itbear.com.cn/html/2026-12/1631412.html"
      ],
-     "ref": "",
-     "dim": "funding"
+     "ref": "@TeslaCharging 官宣 + Teslarati/Neoteo/ITBear",
+     "dim": "products"
     }
    },
    {
@@ -11106,6 +11346,7 @@ function route(){
   setView(v);
 }
 function setView(v){
+  if(typeof closeAxisModal==="function") closeAxisModal();
   if(selMemo && current==="products" && v!=="products"){
     sel = selMemo; selMemo = null;
     persistSel(); drawFilter();
@@ -11121,7 +11362,7 @@ addEventListener("hashchange", route);
 
 /* ---------- 渲染分发 ---------- */
 const draw = () => ({overview:drawOverview,products:drawProducts,models:drawModels,stack:drawStack,dynamics:drawDynamics,scenarios:drawScenarios,debates:drawDebates}[current])();
-const renderAll = () => { if(current==="overview") refreshHero(); draw(); if(!$("#modalLayer").hidden && curPid){ const p=PID[curPid]; if(!p || !inSel(p.co) || (current==="products" && catFilter!=="all" && p.group!==catFilter)) closeModal(); } };
+const renderAll = () => { if(current==="overview") refreshHero(); draw(); if(!$("#modalLayer").hidden && curPid){ const p=PID[curPid]; if(!p || !inSel(p.co) || (current==="products" && catFilter!=="all" && p.group!==catFilter)) closeModal(); } if(!$("#axisModalLayer").hidden && axCo && !inSel(axCo)) closeAxisModal(); };
 
 /* ---------- 小工具 ---------- */
 const NEW_BASE = (()=>{ const a=Date.parse(D.asOf||""), b=Date.parse((D.intel&&D.intel.asOf)||""); return Math.max(isNaN(a)?0:a, isNaN(b)?0:b); })();
@@ -11134,6 +11375,15 @@ function isNew(ds){
   return diff >= 0 && diff <= 14*864e5;
 }
 const newTag = ds => isNew(ds) ? '<span class="new-tag">新</span>' : "";
+/* 各板块「新」标：条目带更新日期字段 d 时按同一 14 天窗口判定；无 d 的历史内容不标 */
+const updTag = o => (o && o.d) ? newTag(o.d) : "";
+/* 公司级「新」标：自动跟随该公司动态里最新事件日期，无需手工维护 d 字段 */
+const coNew = id => {
+  const evs = ((D.dyn||{})[id]||{}).events||[];
+  let m = "";
+  evs.forEach(e=>{ const s=String(e.d||"").slice(0,10); if(s>m) m=s; });
+  return m;
+};
 const lines = t => String(t).split(/[；;]\s*/).map(x=>x.trim()).filter(Boolean);
 const sceneBadge = s => `<span>${esc(s)}</span>`;
 function catGroup(p){ return p.group; }
@@ -11143,7 +11393,7 @@ function drawOverview(){
   const card = c => {
     const prods = D.products.filter(p=>p.co===c.id);
     return `<article class="card co-card" style="--co:var(${coVar(c.id)})">
-      <h3><button class="co-open" data-icard="${esc(c.id)}" title="查看该公司情报详情">${esc(c.name)}</button></h3><div class="en">${esc(c.en)}</div>
+      <h3>${newTag(coNew(c.id))}<button class="co-open" data-icard="${esc(c.id)}" title="查看该公司情报详情">${esc(c.name)}</button></h3><div class="en">${esc(c.en)}</div>
       <div class="stage">${esc(c.stageShort)}</div>
       <p class="pos">${esc(c.oneLine)}</p>
       <div class="prods">${prods.length?prods.map(p=>`<button data-open="${p.id}">${esc(p.name)}</button>`).join(""):'<span style="font-size:12.5px;color:var(--ink-faint)">暂无已发布产品（本体在研）</span>'}</div>
@@ -11249,18 +11499,22 @@ function drawProducts(){
   const ps = D.products.filter(p=>inSel(p.co) && (catFilter==="all"||p.group===catFilter));
   const cats = [["all","全部"],["humanoid","人形/双足/半身"],["wheeled","轮式"],["quadruped","四足"],["hand","灵巧手"]];
   $("#v-products").innerHTML = `
-    <div class="vhead"><h2>产品矩阵</h2><p>${ps.length} 款产品；卡片展示定位与亮点，点击查看含硬件构成的完整档案。</p></div>
+    <div class="vhead"><h2>产品矩阵</h2><p>${ps.length} 款产品，按公司分组；卡片展示定位与亮点，点击查看含硬件构成的完整档案。</p></div>
     <div class="cat-chips">${cats.map(([k,w])=>`<button class="chip${catFilter===k?" on":""}" data-cat="${k}">${w}</button>`).join("")}</div>
-    <div class="grid g3">${ps.map(p=>{
-      const c = CID[p.co];
-      return `<article class="card p-card" style="--co:var(${coVar(p.co)})" data-open="${p.id}">
-        <div class="top"><span class="name">${esc(p.name)}</span><span class="badge co">${esc(c.name)}</span><span class="badge">${esc(p.cat)}</span></div>
-        <div class="scene">${p.scenes.map(sceneBadge).join("") || '<span>场景未填</span>'}</div>
-        ${(p.hl&&p.hl.length)?`<div class="hl">${p.hl.map(h=>`<b ${coStyle(p.co)}>${esc(h)}</b>`).join("")}</div>`:""}
-        <div class="desc">${p.pos?esc(p.pos):'<span class="p-empty">产品定位调研表暂未填写</span>'}</div>
-        ${p.spec?`<div class="spec">${esc(p.spec)}</div>`:""}
-      </article>`;
-    }).join("") || '<div class="card">当前筛选条件下没有产品。</div>'}</div>`;
+    ${D.companies.filter(c=>inSel(c.id)).map(c=>{
+      const rows = ps.filter(p=>p.co===c.id);
+      if(!rows.length) return "";
+      return `<section class="co-group" style="--co:var(${coVar(c.id)})">
+        <div class="cg-head"><i></i><b>${esc(c.name)}</b><span class="en">${esc(c.en)}</span>${newTag(coNew(c.id))}<span class="cg-n">${rows.length} 款产品</span></div>
+        <div class="grid g3">${rows.map(p=>`<article class="card p-card" style="--co:var(${coVar(p.co)})" data-open="${p.id}">
+          <div class="top"><span class="name">${updTag(p)}${esc(p.name)}</span><span class="badge">${esc(p.cat)}</span></div>
+          <div class="scene">${p.scenes.map(sceneBadge).join("") || '<span>场景未填</span>'}</div>
+          ${(p.hl&&p.hl.length)?`<div class="hl">${p.hl.map(h=>`<b ${coStyle(p.co)}>${esc(h)}</b>`).join("")}</div>`:""}
+          <div class="desc">${p.pos?esc(p.pos):'<span class="p-empty">产品定位调研表暂未填写</span>'}</div>
+          ${p.spec?`<div class="spec">${esc(p.spec)}</div>`:""}
+        </article>`).join("")}</div>
+      </section>`;
+    }).join("") || '<div class="card">当前筛选条件下没有产品。</div>'}`;
   $$("#v-products [data-cat]").forEach(b=>b.addEventListener("click",()=>{catFilter=b.dataset.cat;drawProducts();}));
   $$("#v-products [data-open]").forEach(b=>b.addEventListener("click",()=>openModal(b.dataset.open)));
 }
@@ -11273,7 +11527,7 @@ function drawModels(){
     ${cos.map(c=>{
       const p = c.pipe;
       return `<section class="co-sec" style="--co:var(${coVar(c.id)})">
-        <h3><i></i>${esc(c.name)}<span class="badge">${esc(c.en)}</span></h3>
+        <h3><i></i>${newTag(coNew(c.id))}${esc(c.name)}<span class="badge">${esc(c.en)}</span></h3>
         <div class="pipe">${p.map((n,i)=>`<div class="node"><h4>${esc(n.h)}</h4><p>${esc(n.p)}</p></div>${i<p.length-1?'<div class="arr">→</div>':""}`).join("")}</div>
         <div class="m3">
           <div class="card"><h4>整体运行链路</h4><p>${esc(c.run)}</p></div>
@@ -11291,13 +11545,12 @@ function drawStack(){
   $("#v-stack").innerHTML = `
     <div class="vhead"><h2>硬件构成矩阵</h2></div>
     <div class="tbl-scroll"><table class="mx">
-      <thead><tr><th class="fixl">产品</th><th class="fixl2">公司</th>${cols.map(c=>`<th data-tip="${esc(c.tip||c.name)}">${esc(c.name)}</th>`).join("")}</tr></thead>
+      <thead><tr><th class="fixl">产品</th>${cols.map(c=>`<th data-tip="${esc(c.tip||c.name)}">${esc(c.name)}</th>`).join("")}</tr></thead>
       <tbody>${D.companies.filter(c=>inSel(c.id)).map(c=>{
         const rows = ps.filter(p=>p.co===c.id);
         if(!rows.length) return "";
-        return rows.map((p,i)=>`<tr>
-          <td class="fixl" style="--co:var(${coVar(p.co)})"><button data-open="${p.id}" style="background:none;padding:0;font-weight:650;cursor:pointer">${esc(p.name)}</button><small>${esc(p.cat)}</small></td>
-          <td style="white-space:nowrap;color:var(--ink-dim)">${i===0?`<span style="color:var(--${"c"}-${p.co})"></span>${esc(c.name)}`:""}</td>
+        return `<tr class="mx-co" style="--co:var(${coVar(c.id)})"><td class="fixl" colspan="${cols.length+1}"><i></i><b>${esc(c.name)}</b><span class="en">${esc(c.en)}</span>${newTag(coNew(c.id))}<em>${rows.length} 款产品</em></td></tr>` + rows.map(p=>`<tr>
+          <td class="fixl" style="--co:var(${coVar(p.co)})"><button data-open="${p.id}" style="background:none;padding:0;font-weight:650;cursor:pointer">${updTag(p)}${esc(p.name)}</button><small>${esc(p.cat)}</small></td>
           ${cols.map(col=>{
             const hwp = p.hw?.[col.name];
             if(!hwp || !hwp.v) return `<td class="none">—</td>`;
@@ -11373,7 +11626,7 @@ function citeText(co, e){
   const names = src.filter(v=>!IS_URL(v)).concat(ref.filter(v=>!IS_URL(v)));
   const srcPart = urls.length ? urls.join(" ; ") : (names.join(" · ") || "来源未公开");
   const conf = {confirmed:"双源确认",single:"单源待校验",conflict:"口径冲突并存"}[e.conf]||"单源待校验";
-  return `${name}（${e.d}）：${e.t}。〔${conf}〕来源：${srcPart}。引自 EMBOD·INDEX 具身智能公司图谱 https://jmm-robot-map.netlify.app/ （数据截至 ${D.asOf}）`;
+  return `${name}（${e.d}）：${e.t}。〔${conf}〕来源：${srcPart}。引自 机器人行业图谱 https://jingmeiyang-sys.github.io/jmm-robot-map/ （数据截至 ${D.asOf}）`;
 }
 function copyCite(btn){
   const [co,i] = btn.dataset.cite.split(":");
@@ -11400,7 +11653,7 @@ function drawScenarios(){
     ps.forEach(p=>{ if(p.scenes.includes(s)) (hits[p.co] ||= []).push(p); });
     return `<tr><td><b>${esc(s)}</b><div style="font-size:11px;color:var(--ink-faint)">${cos.filter(c=>hits[c.id]).length} 家</div></td>
       ${cos.map(c=>{ const h=hits[c.id];
-        return h ? `<td style="--co:var(${coVar(c.id)})">${h.map(p=>`<button class="pchip" data-open="${p.id}">${esc(p.name)}</button>`).join("")}</td>` : `<td class="void">—</td>`;
+        return h ? `<td style="--co:var(${coVar(c.id)})">${h.map(p=>`<button class="pchip" data-open="${p.id}">${updTag(p)}${esc(p.name)}</button>`).join("")}</td>` : `<td class="void">—</td>`;
       }).join("")}</tr>`;
   }).join("");
   const noProd = cos.filter(c=>!D.products.some(p=>p.co===c.id));
@@ -11413,7 +11666,7 @@ function drawScenarios(){
         <tbody>${rows}${npRow}</tbody></table></div>
       <div class="sc-split" role="separator" aria-orientation="vertical" aria-label="拖动调节左右两栏宽度" tabindex="0" title="拖动调节左右比例（双击复位）"></div>
       <div class="co-notes">
-        ${cos.map(c=>`<div class="card" style="--co:var(${coVar(c.id)})"><h4><i></i>${esc(c.name)}<span class="badge">${esc(c.en)}</span></h4>
+        ${cos.map(c=>`<div class="card" style="--co:var(${coVar(c.id)})"><h4><i></i>${newTag(coNew(c.id))}${esc(c.name)}<span class="badge">${esc(c.en)}</span></h4>
           <div class="k">解决方案</div><p>${c.solutions.map(esc).join("<br>")}</p>
           <div class="k">主要客户</div><p>${c.customers.map(esc).join("<br>")}</p>
           <div class="k">当前阶段</div><p>${c.stages.map(esc).join("<br>")}</p>
@@ -11459,8 +11712,8 @@ function bindSplit(){
 const axisX = p => `calc(var(--track-inset) + (100% - var(--track-inset)*2)*${p})`;
 function drawDebates(){
   $("#v-debates").innerHTML = `
-    <div class="vhead"><h2>路线分歧</h2><p>各公司在数据路线、本体形态、自研边界与商业模式上的真实分歧。位置为按表格原文 + 官网公开证据的定性判断，附依据；该维度确无公开口径的公司单独列出，不硬猜。点胶囊可定位到下方对应依据。</p></div>
-    ${D.axes.map(a=>{
+    <div class="vhead"><h2>路线分歧</h2><p>各公司在数据路线、本体形态、自研边界与商业模式上的真实分歧。位置为按表格原文 + 官网公开证据的定性判断；鼠标悬停公司胶囊即在其旁弹出立场与依据卡片，移开自动收起；点击后卡片常驻，点 × 关闭。该维度确无公开口径的公司单独列出，不硬猜。</p></div>
+    ${D.axes.map((a,ai)=>{
       const st = a.stances.filter(s=>inSel(s.co)).sort((x,y)=>x.pos-y.pos);
       const miss = D.companies.filter(c=>inSel(c.id) && !a.stances.some(s=>s.co===c.id));
       return `<section class="card axis" style="--co:#888">
@@ -11470,21 +11723,93 @@ function drawDebates(){
         <div class="track"><div class="rail"></div>${[0,.25,.5,.75,1].map(t=>`<div class="tick" style="left:${axisX(t)}"></div>`).join("")}
           ${st.map(s=>`<i class="dot" style="left:${axisX(s.pos)};--co:var(${coVar(s.co)})" title="${esc(CID[s.co].name)}"></i>`).join("")}
           ${st.map(s=>`<i class="stem" data-co="${s.co}" style="left:${axisX(s.pos)};--co:var(${coVar(s.co)})"></i>`).join("")}
-          ${st.map(s=>`<button class="pos-chip" data-co="${s.co}" data-x="${s.pos}" style="left:${axisX(s.pos)};--co:var(${coVar(s.co)})"><b>${esc(CID[s.co].name)}</b><span>${esc(s.short)}</span></button>`).join("")}
+          ${st.map(s=>`<button class="pos-chip" data-co="${s.co}" data-ax="${ai}" data-x="${s.pos}" style="left:${axisX(s.pos)};--co:var(${coVar(s.co)})" title="悬停预览 · 点击常驻"><b>${esc(CID[s.co].name)}</b><span>${esc(s.short)}</span></button>`).join("")}
         </div>
         ${miss.length?`<p class="quotes"><span class="miss">该维度确无公开口径，不做推测：${miss.map(c=>esc(c.name)).join("、")}</span></p>`:""}
-        <div class="quotes">${st.map(s=>`<p data-q="${s.co}"><b ${coStyle(s.co)}>${esc(CID[s.co].name)}</b> —— ${esc(s.evidence)}</p>`).join("")}</div>
       </section>`;
     }).join("")}`;
   layoutTracks();
-  $$("#v-debates .pos-chip").forEach(b=>b.addEventListener("click",()=>{
-    const axis=b.closest(".axis"), co=b.dataset.co;
-    axis.querySelectorAll(".hot").forEach(x=>x.classList.remove("hot"));
-    b.classList.add("hot");
-    const q=axis.querySelector(`.quotes p[data-q="${co}"]`);
-    if(q){ q.classList.add("hot"); q.scrollIntoView({behavior:"smooth",block:"center"}); }
-  }));
+  $$("#v-debates .pos-chip").forEach(b=>{
+    b.addEventListener("click",()=>openAxisModal(b.dataset.co,+b.dataset.ax,b,true));
+    b.addEventListener("mouseenter",()=>openAxisModal(b.dataset.co,+b.dataset.ax,b,false));
+    b.addEventListener("mouseleave",scheduleAxisClose);
+    b.addEventListener("focus",()=>openAxisModal(b.dataset.co,+b.dataset.ax,b,false));
+    b.addEventListener("blur",scheduleAxisClose);
+  });
 }
+/* ---------- 路线分歧 · 依据悬浮卡（锚定胶囊旁；悬停预览 / 点击常驻） ---------- */
+let axReturnFocus = null, axPinned = false, axHideTimer = null, axCo = null, axAi = null, axAnchor = null;
+function positionAxisCard(){
+  const layer = $("#axisModalLayer");
+  if(layer.hidden || !axAnchor || !axAnchor.isConnected) return;
+  const m = layer.querySelector(".modal");
+  const r = axAnchor.getBoundingClientRect();
+  const w = m.offsetWidth, h = m.offsetHeight;
+  let x = r.left + r.width/2 - w/2;
+  x = Math.max(12, Math.min(x, innerWidth - w - 12));
+  let y = r.bottom + 10;
+  if(y + h > innerHeight - 12) y = Math.max(12, r.top - 10 - h);
+  m.style.left = x + "px";
+  m.style.top = y + "px";
+}
+function openAxisModal(co, ai, opener, pinned){
+  const a = (D.axes||[])[ai]; if(!a) return;
+  const s = a.stances.find(x=>x.co===co); if(!s) return;
+  clearTimeout(axHideTimer);
+  const layer = $("#axisModalLayer");
+  const same = !layer.hidden && axCo===co && axAi===ai;
+  axCo = co; axAi = ai;
+  if(pinned) axPinned = true;
+  if(opener) axAnchor = opener;
+  if(!same){
+    axReturnFocus = opener || null;
+    $("#axTitle").innerHTML = `${newTag(coNew(co))}${esc(CID[co].name)}`;
+    $("#axSub").textContent = `${a.q} · ${a.short}`;
+    $("#axBody").innerHTML = `
+      <div class="m-co-bar" style="--co:var(${coVar(co)})"></div>
+      <div class="msec"><h4>该公司立场</h4>
+        <div class="mfield"><div class="v">${updTag(s)}<b ${coStyle(co)}>${esc(s.short)}</b></div></div>
+        <div class="mfield"><div class="k">依据</div><div class="v">${esc(s.evidence)}</div></div>
+      </div>`;
+  }
+  layer.hidden = false;
+  layer.classList.toggle("pinned", axPinned);
+  layer.querySelector(".modal").setAttribute("aria-modal", axPinned ? "true" : "false");
+  positionAxisCard();
+  if(axPinned && !same) layer.querySelector(".modal").focus();
+}
+function scheduleAxisClose(){
+  if(axPinned) return;
+  clearTimeout(axHideTimer);
+  axHideTimer = setTimeout(()=>{ if(!axPinned) closeAxisModal(); }, 250);
+}
+function closeAxisModal(){
+  const layer = $("#axisModalLayer");
+  clearTimeout(axHideTimer);
+  const wasOpen = !layer.hidden;
+  layer.hidden = true;
+  layer.classList.remove("pinned");
+  axPinned = false; axCo = null; axAi = null; axAnchor = null;
+  if(wasOpen && axReturnFocus && axReturnFocus.isConnected){ try{axReturnFocus.focus()}catch{} }
+  axReturnFocus = null;
+}
+$$("#axisModalLayer [data-axclose]").forEach(el=>el.addEventListener("click",closeAxisModal));
+/* 鼠标从胶囊移入卡片可继续阅读；移出且未常驻则延时收起 */
+$("#axisModalLayer .modal").addEventListener("mouseenter",()=>clearTimeout(axHideTimer));
+$("#axisModalLayer .modal").addEventListener("mouseleave",scheduleAxisClose);
+addEventListener("scroll",positionAxisCard,true);
+addEventListener("resize",positionAxisCard);
+addEventListener("keydown",e=>{
+  if($("#axisModalLayer").hidden) return;
+  if(e.key==="Escape"){ closeAxisModal(); return; }
+  if(e.key==="Tab"){
+    const f = $$("#axisModalLayer .modal button:not([disabled]), #axisModalLayer .modal a[href]").filter(x=>x.offsetParent!==null);
+    if(!f.length) return;
+    const first=f[0], last=f[f.length-1], a=document.activeElement;
+    if(e.shiftKey && (a===first || a===$("#axisModalLayer .modal"))){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && a===last){ e.preventDefault(); first.focus(); }
+  }
+});
 /* 立场胶囊保持真实位置；同行放不下时按行错开悬挂，避免公司变多后互相重叠 */
 function layoutTracks(){
   $$("#v-debates .track").forEach(tr=>{
@@ -11529,7 +11854,7 @@ function openModal(pid, replace){
   if($("#modalLayer").hidden) modalReturnFocus = document.activeElement;
   curPid = pid;
   const c = CID[p.co];
-  $("#mTitle").textContent = p.name;
+  $("#mTitle").innerHTML = updTag(p) + esc(p.name);
   $("#mSub").innerHTML = `<span style="color:var(${coVar(p.co)});font-weight:700">${esc(c.name)}</span> · ${esc(p.cat)} · ${p.scenes.map(esc).join(" / ")||"场景未填"}`;
   const list = modalList(), i = list.findIndex(x=>x.id===pid);
   $("#mPrev").disabled = i<=0; $("#mNext").disabled = i>=list.length-1;
@@ -11553,7 +11878,7 @@ function openModal(pid, replace){
       ${D.axes.map(a=>{const st=a.stances.find(s=>s.co===p.co);return `<div class="mfield"><div class="k">${esc(a.short)}</div><div class="v">${st?esc(st.short):"未明确"}</div></div>`;}).join("")}
     </div>
     <div class="msec"><h4>⑥ 近期动态（官网信息）</h4>
-      ${(((D.dyn||{})[p.co]||{}).events||[]).slice(0,4).map(e=>`<div class="mfield"><div class="k">${esc(e.d)}</div><div class="v">${esc(e.t)}</div></div>`).join("")||'<div class="mfield"><div class="v empty">暂无补全动态</div></div>'}
+      ${(((D.dyn||{})[p.co]||{}).events||[]).slice(0,4).map(e=>`<div class="mfield"><div class="k">${newTag(e.d)}${esc(e.d)}</div><div class="v">${esc(e.t)}</div></div>`).join("")||'<div class="mfield"><div class="v empty">暂无补全动态</div></div>'}
     </div>`;
   $("#modalLayer").hidden = false;
   const target = "#product/"+pid;
