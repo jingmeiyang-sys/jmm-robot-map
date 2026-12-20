@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jmm-robot-map.netlify.app/sitemap.xml
