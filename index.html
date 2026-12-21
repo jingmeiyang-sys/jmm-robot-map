@@ -10048,6 +10048,13 @@ window.PAGE_DATA = {
      "original": "页眉品牌、浏览器标题、分享元信息、结构化数据与引用文案统一由 EMBOD·INDEX 改为「机器人行业图谱」；canonical/og/引用网址同步指向 GitHub Pages 主站；页面描述修正为 18 家公司、40 款产品现状（原文案仍写 12 家/31 款且含已删除的百度）",
      "src": "本轮 UI 调整",
      "ref": ""
+    },
+    {
+     "type": "结构",
+     "title": "「Jmm 的个人主页」入口接通",
+     "original": "页眉下拉菜单中的个人主页入口由「敬请期待」占位改为可点击链接，新标签页打开作者主页（GitHub Pages）",
+     "src": "本轮配置",
+     "ref": ""
     }
    ],
    "removed": []
@@ -11169,7 +11176,7 @@ document.addEventListener("click",()=>closeTM());
 
 /* ---------- 作者入口 ---------- */
 /* 个人主页链接：做好后把 URL 填进 AUTHOR_URL 并重建即可，菜单项将新标签页打开 */
-const AUTHOR_URL = "";
+const AUTHOR_URL = "https://jingmeiyang-sys.github.io/jingmei-me/";
 $("#authorSlot").innerHTML = AUTHOR_URL
   ? `<a href="${esc(AUTHOR_URL)}" target="_blank" rel="noopener">Jmm 的个人主页 ↗</a>`
   : `<span class="off">个人主页 · 敬请期待</span>`;
